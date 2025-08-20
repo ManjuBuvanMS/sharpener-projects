@@ -1,0 +1,20 @@
+{
+    "recommendations": [
+        "ms-vscode.vscode-node-azure-pack",
+        "xabikos.JavaScriptSnippets", 
+        "formulahendry.auto-rename-tag",
+        "ms-vscode.vscode-json",
+        "eamodio.gitlens",
+        "rangav.vscode-thunder-client",
+        "ritwickdey.liveserver",
+        "esbenp.prettier-vscode",
+        "ms-vscode.vscode-eslint",
+        "mtxr.sqltools",
+        "formulahendry.code-runner",
+        "bradlc.vscode-tailwindcss",
+        "ms-vscode.vscode-typescript-next",
+        "christian-kohler.path-intellisense",
+        "alefragnani.Bookmarks",
+        "ms-vsliveshare.vsliveshare"
+    ]
+}

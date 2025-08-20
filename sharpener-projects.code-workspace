@@ -1,0 +1,128 @@
+{
+    "folders": [
+        {
+            "name": "🏠 Root",
+            "path": "."
+        },
+        {
+            "name": "🛒 E-commerce API",
+            "path": "./ecommerce API"
+        },
+        {
+            "name": "🛍️ E-commerce API v2",
+            "path": "./ecommerce-api"
+        },
+        {
+            "name": "📅 Booking App",
+            "path": "./Full stack Booking Appointment App"
+        },
+        {
+            "name": "💰 Expense App",
+            "path": "./Full stack Expense App"
+        },
+        {
+            "name": "🏪 Seller Project",
+            "path": "./sellerproject"
+        },
+        {
+            "name": "🗄️ Database Relations",
+            "path": "./many to many associations"
+        },
+        {
+            "name": "🚌 Bus Booking",
+            "path": "./busbooking"
+        },
+        {
+            "name": "⚡ Middleware Examples",
+            "path": "./Middelwaer creations"
+        }
+    ],
+    "settings": {
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true,
+        "editor.detectIndentation": true,
+        "files.autoSave": "afterDelay",
+        "files.autoSaveDelay": 1000,
+        "terminal.integrated.defaultProfile.windows": "Command Prompt",
+        "emmet.includeLanguages": {
+            "javascript": "javascriptreact"
+        },
+        "javascript.preferences.quoteStyle": "single",
+        "typescript.preferences.quoteStyle": "single"
+    },
+    "extensions": {
+        "recommendations": [
+            "ms-vscode.vscode-node-azure-pack",
+            "xabikos.JavaScriptSnippets",
+            "formulahendry.auto-rename-tag",
+            "ms-vscode.vscode-json",
+            "eamodio.gitlens",
+            "rangav.vscode-thunder-client",
+            "ritwickdey.liveserver",
+            "esbenp.prettier-vscode",
+            "ms-vscode.vscode-eslint",
+            "mtxr.sqltools",
+            "formulahendry.code-runner"
+        ]
+    },
+    "launch": {
+        "version": "0.2.0",
+        "configurations": [
+            {
+                "name": "🚀 Launch Sharpner.js",
+                "type": "node",
+                "request": "launch",
+                "program": "${workspaceFolder}/sharpner.js",
+                "console": "integratedTerminal",
+                "restart": true,
+                "env": {
+                    "NODE_ENV": "development"
+                }
+            },
+            {
+                "name": "🚀 Launch Task3.js",
+                "type": "node",
+                "request": "launch",
+                "program": "${workspaceFolder}/task3.js",
+                "console": "integratedTerminal",
+                "restart": true,
+                "env": {
+                    "NODE_ENV": "development"
+                }
+            },
+            {
+                "name": "🛒 E-commerce API Server",
+                "type": "node",
+                "request": "launch",
+                "program": "${workspaceFolder}/ecommerce API/server.js",
+                "console": "integratedTerminal",
+                "restart": true,
+                "env": {
+                    "NODE_ENV": "development"
+                }
+            },
+            {
+                "name": "🛍️ E-commerce API v2",
+                "type": "node",
+                "request": "launch",
+                "program": "${workspaceFolder}/ecommerce-api/app.js",
+                "console": "integratedTerminal",
+                "restart": true,
+                "env": {
+                    "NODE_ENV": "development"
+                }
+            },
+            {
+                "name": "⚡ Middleware Task4",
+                "type": "node",
+                "request": "launch",
+                "program": "${workspaceFolder}/Middelwaer creations/task4.js",
+                "console": "integratedTerminal",
+                "restart": true,
+                "env": {
+                    "NODE_ENV": "development"
+                }
+            }
+        ]
+    }
+}

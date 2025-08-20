@@ -1,0 +1,98 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "🚀 Debug Sharpner.js",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/sharpner.js",
+            "console": "integratedTerminal",
+            "restart": true,
+            "env": {
+                "NODE_ENV": "development"
+            },
+            "skipFiles": [
+                "<node_internals>/**"
+            ]
+        },
+        {
+            "name": "🚀 Debug Task3.js",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/task3.js",
+            "console": "integratedTerminal",
+            "restart": true,
+            "env": {
+                "NODE_ENV": "development"
+            },
+            "skipFiles": [
+                "<node_internals>/**"
+            ]
+        },
+        {
+            "name": "🛒 Debug E-commerce API",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/ecommerce API/server.js",
+            "console": "integratedTerminal",
+            "restart": true,
+            "env": {
+                "NODE_ENV": "development"
+            },
+            "skipFiles": [
+                "<node_internals>/**"
+            ]
+        },
+        {
+            "name": "🛍️ Debug E-commerce API v2",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/ecommerce-api/app.js",
+            "console": "integratedTerminal",
+            "restart": true,
+            "env": {
+                "NODE_ENV": "development"
+            },
+            "skipFiles": [
+                "<node_internals>/**"
+            ]
+        },
+        {
+            "name": "⚡ Debug Middleware Task4",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/Middelwaer creations/task4.js",
+            "console": "integratedTerminal",
+            "restart": true,
+            "env": {
+                "NODE_ENV": "development"
+            },
+            "skipFiles": [
+                "<node_internals>/**"
+            ]
+        },
+        {
+            "name": "🔧 Debug Node Task 4",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/node task 4/app.js",
+            "console": "integratedTerminal",
+            "restart": true,
+            "env": {
+                "NODE_ENV": "development"
+            },
+            "skipFiles": [
+                "<node_internals>/**"
+            ]
+        },
+        {
+            "name": "🔍 Attach to Process",
+            "type": "node",
+            "request": "attach",
+            "port": 9229,
+            "restart": true,
+            "localRoot": "${workspaceFolder}",
+            "remoteRoot": "."
+        }
+    ]
+}
