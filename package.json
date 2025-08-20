@@ -1,0 +1,38 @@
+{
+  "name": "sharpener-projects",
+  "version": "1.0.0",
+  "description": "Collection of Node.js and Express.js learning projects",
+  "main": "sharpner.js",
+  "scripts": {
+    "start": "node sharpner.js",
+    "start:task3": "node task3.js",
+    "start:ecommerce": "node \"ecommerce API/server.js\"",
+    "start:ecommerce-v2": "node \"ecommerce-api/app.js\"",
+    "start:middleware": "node \"Middelwaer creations/task4.js\"",
+    "install-all": "find . -name 'package.json' -not -path './node_modules/*' -execdir npm install \\;",
+    "dev": "nodemon sharpner.js",
+    "dev:task3": "nodemon task3.js",
+    "test-setup": "node test-setup.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "learning",
+    "tutorial",
+    "api",
+    "backend"
+  ],
+  "author": "Sharpener",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
